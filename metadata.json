@@ -1,0 +1,8 @@
+{
+  "name": "UIPM Cinema Studio",
+  "description": "Advanced AI film development and cinematic production studio by Universal Institute of Professional Management (UIPM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
