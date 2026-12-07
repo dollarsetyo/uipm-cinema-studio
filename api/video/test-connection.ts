@@ -1,12 +1,10 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node';
-
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: any, res: any) {
   const aiportKey = process.env.AIPORT_API_KEY || '';
   const klingKey = process.env.KLING_API_KEY || '';
 
   return res.status(200).json({
     ok: true,
-    method: req.method,
+    method: req?.method || 'GET',
     hasAiportKey: Boolean(aiportKey),
     hasKlingKey: Boolean(klingKey),
     message: aiportKey
