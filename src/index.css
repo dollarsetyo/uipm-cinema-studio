@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-studio-void: #060911;
+  --color-studio-navy: #0A1120;
+  --color-studio-panel: #0F182B;
+  --color-studio-elevated: #142038;
+  --color-studio-gold: #D4AF37;
+  --color-studio-gold-bright: #E8C96D;
+  --color-studio-gold-deep: #9E7D1B;
+  --color-studio-ivory: #F4F1EA;
+  --color-studio-silver: #A7B4C9;
+  --color-studio-slate: #6F7E97;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #060911;
+    color: #F4F1EA;
+    color-scheme: dark;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle custom scrollbars matching dark navy & antique gold */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060911;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.22);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
